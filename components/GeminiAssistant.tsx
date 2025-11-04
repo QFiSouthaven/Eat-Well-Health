@@ -155,7 +155,7 @@ const GeminiAssistant: React.FC = () => {
                         value={prompt}
                         onChange={(e) => setPrompt(e.target.value)}
                         placeholder="Ask a question..."
-                        className="flex-grow p-3 bg-white border border-base-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"
+                        className="flex-grow p-3 bg-base-200 text-text-primary border border-base-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"
                         disabled={isLoading}
                     />
                     <button type="submit" className="bg-primary text-white p-3 rounded-lg hover:bg-primary-focus disabled:bg-gray-400" disabled={isLoading || !prompt.trim()}>
@@ -163,12 +163,12 @@ const GeminiAssistant: React.FC = () => {
                     </button>
                 </form>
                 <div className="text-xs text-text-secondary mt-2 flex justify-center items-center gap-4">
-                    <select value={model} onChange={e => setModel(e.target.value as any)} className="p-1 bg-white border border-base-300 rounded-md text-xs focus:outline-none focus:ring-1 focus:ring-primary">
+                    <select value={model} onChange={e => setModel(e.target.value as any)} className="p-1 bg-base-200 text-text-primary border border-base-300 rounded-md text-xs focus:outline-none focus:ring-1 focus:ring-primary">
                         <option value="gemini-2.5-flash-lite">Fast</option>
                         <option value="gemini-2.5-flash">Balanced</option>
                         <option value="gemini-2.5-pro">Advanced</option>
                     </select>
-                    <select value={grounding || 'none'} onChange={e => setGrounding(e.target.value === 'none' ? undefined : e.target.value as any)} className="p-1 bg-white border border-base-300 rounded-md text-xs focus:outline-none focus:ring-1 focus:ring-primary">
+                    <select value={grounding || 'none'} onChange={e => setGrounding(e.target.value === 'none' ? undefined : e.target.value as any)} className="p-1 bg-base-200 text-text-primary border border-base-300 rounded-md text-xs focus:outline-none focus:ring-1 focus:ring-primary">
                         <option value="none">No Grounding</option>
                         <option value="search">Web Search</option>
                         <option value="maps">Local Search</option>

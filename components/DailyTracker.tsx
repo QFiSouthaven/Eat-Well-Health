@@ -35,7 +35,7 @@ const DailyTracker: React.FC = () => {
              type="date"
              value={selectedDate}
              onChange={(e) => setSelectedDate(e.target.value)}
-             className="w-full p-2 bg-white border border-base-300 rounded-md mb-4 focus:outline-none focus:ring-2 focus:ring-primary"
+             className="w-full p-2 bg-base-200 text-text-primary border border-base-300 rounded-md mb-4 focus:outline-none focus:ring-2 focus:ring-primary"
             />
           <TrackerForm log={selectedLog} onSave={handleSaveLog} date={selectedDate} />
         </div>

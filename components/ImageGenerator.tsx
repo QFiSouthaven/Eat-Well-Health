@@ -59,7 +59,7 @@ const ImageGenerator: React.FC<ImageGeneratorProps> = ({ onClose }) => {
                             value={prompt}
                             onChange={(e) => setPrompt(e.target.value)}
                             placeholder="e.g., a serene garden with fresh vegetables"
-                            className="w-full p-2 bg-white border border-base-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary"
+                            className="w-full p-2 bg-base-200 text-text-primary border border-base-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary"
                             disabled={isLoading}
                         />
                     </div>
@@ -69,7 +69,7 @@ const ImageGenerator: React.FC<ImageGeneratorProps> = ({ onClose }) => {
                             id="aspect-ratio"
                             value={aspectRatio} 
                             onChange={(e) => setAspectRatio(e.target.value as any)} 
-                            className="w-full p-2 bg-white border border-base-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary"
+                            className="w-full p-2 bg-base-200 text-text-primary border border-base-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary"
                             disabled={isLoading}
                         >
                             <option value="1:1">Square (1:1)</option>

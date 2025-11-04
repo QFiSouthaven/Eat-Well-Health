@@ -21,13 +21,14 @@ export const generateLocalMealPlan = (): MealPlan => {
         throw new Error("Not enough recipes in the static data to generate a full meal plan.");
     }
 
-    const breakfast = getRandomItem(breakfastOptions);
-    const lunch = getRandomItem(lunchOptions);
-    const dinner = getRandomItem(dinnerOptions);
+    // FIX: Add explicit types for meal variables to resolve type inference errors.
+    const breakfast: Recipe = getRandomItem(breakfastOptions);
+    const lunch: Recipe = getRandomItem(lunchOptions);
+    const dinner: Recipe = getRandomItem(dinnerOptions);
 
     // Get two different snacks
-    const morningSnack = getRandomItem(snackOptions);
-    let afternoonSnack = getRandomItem(snackOptions);
+    const morningSnack: Recipe = getRandomItem(snackOptions);
+    let afternoonSnack: Recipe = getRandomItem(snackOptions);
     // Ensure snacks are different if possible
     if (snackOptions.length > 1) {
         while (afternoonSnack.recipe_id === morningSnack.recipe_id) {

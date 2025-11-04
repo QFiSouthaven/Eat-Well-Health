@@ -55,7 +55,7 @@ const App: React.FC = () => {
                 </div>
             </header>
 
-            <main className="flex-grow bg-base-100 pb-20">
+            <main className="flex-grow pb-20">
                 {disclaimerAccepted && renderContent()}
             </main>
 
