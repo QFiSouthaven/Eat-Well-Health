@@ -1,0 +1,7 @@
+{
+  "name": "Eat Well, Live Happy",
+  "description": "A progressive web app to help manage pre-diabetes and hiatal hernia through a smart meal planner, recipe database, daily tracker, and lifestyle guides.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
