@@ -29,17 +29,17 @@ const DailyTracker: React.FC = () => {
           <p className="text-text-secondary mt-2">Log your journey to see your progress and gain insights.</p>
       </div>
       <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8">
-        <div className="bg-white p-6 rounded-lg shadow-md">
+        <div className="bg-base-200 p-6 rounded-lg shadow-md">
            <h3 className="text-xl font-bold mb-4 text-text-primary">Log for {selectedDate}</h3>
            <input
              type="date"
              value={selectedDate}
              onChange={(e) => setSelectedDate(e.target.value)}
-             className="w-full p-2 border rounded-md mb-4"
+             className="w-full p-2 bg-white border border-base-300 rounded-md mb-4 focus:outline-none focus:ring-2 focus:ring-primary"
             />
           <TrackerForm log={selectedLog} onSave={handleSaveLog} date={selectedDate} />
         </div>
-        <div className="bg-white p-6 rounded-lg shadow-md">
+        <div className="bg-base-200 p-6 rounded-lg shadow-md">
             <h3 className="text-xl font-bold mb-4 text-text-primary">Your Week at a Glance</h3>
             <TrackerVisuals logs={logs} />
         </div>

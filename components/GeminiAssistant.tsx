@@ -122,15 +122,15 @@ const GeminiAssistant: React.FC = () => {
 
             {showImageGenerator && <ImageGenerator onClose={() => setShowImageGenerator(false)} />}
             
-            <div className="flex-grow overflow-y-auto mb-4 p-4 bg-white rounded-lg shadow-inner space-y-4">
+            <div className="flex-grow overflow-y-auto mb-4 p-4 bg-base-200 rounded-lg shadow-inner space-y-4">
                 {history.map((msg, index) => (
                     <div key={index} className={`flex ${msg.role === 'user' ? 'justify-end' : 'justify-start'}`}>
-                        <div className={`p-3 rounded-lg max-w-lg ${msg.role === 'user' ? 'bg-primary text-white' : 'bg-base-200'}`}>
+                        <div className={`p-3 rounded-lg max-w-lg ${msg.role === 'user' ? 'bg-primary text-white' : 'bg-base-300'}`}>
                             {renderMessageContent(msg)}
                         </div>
                     </div>
                 ))}
-                {isLoading && <div className="flex justify-start"><div className="p-3 rounded-lg bg-base-200"><Spinner/></div></div>}
+                {isLoading && <div className="flex justify-start"><div className="p-3 rounded-lg bg-base-300"><Spinner/></div></div>}
                 {error && <div className="text-red-500 text-sm text-center">{error}</div>}
                 <div ref={chatEndRef} />
             </div>
@@ -155,7 +155,7 @@ const GeminiAssistant: React.FC = () => {
                         value={prompt}
                         onChange={(e) => setPrompt(e.target.value)}
                         placeholder="Ask a question..."
-                        className="flex-grow p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"
+                        className="flex-grow p-3 bg-white border border-base-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"
                         disabled={isLoading}
                     />
                     <button type="submit" className="bg-primary text-white p-3 rounded-lg hover:bg-primary-focus disabled:bg-gray-400" disabled={isLoading || !prompt.trim()}>
@@ -163,12 +163,12 @@ const GeminiAssistant: React.FC = () => {
                     </button>
                 </form>
                 <div className="text-xs text-text-secondary mt-2 flex justify-center items-center gap-4">
-                    <select value={model} onChange={e => setModel(e.target.value as any)} className="bg-transparent border-none text-xs focus:outline-none">
+                    <select value={model} onChange={e => setModel(e.target.value as any)} className="p-1 bg-white border border-base-300 rounded-md text-xs focus:outline-none focus:ring-1 focus:ring-primary">
                         <option value="gemini-2.5-flash-lite">Fast</option>
                         <option value="gemini-2.5-flash">Balanced</option>
                         <option value="gemini-2.5-pro">Advanced</option>
                     </select>
-                    <select value={grounding || 'none'} onChange={e => setGrounding(e.target.value === 'none' ? undefined : e.target.value as any)} className="bg-transparent border-none text-xs focus:outline-none">
+                    <select value={grounding || 'none'} onChange={e => setGrounding(e.target.value === 'none' ? undefined : e.target.value as any)} className="p-1 bg-white border border-base-300 rounded-md text-xs focus:outline-none focus:ring-1 focus:ring-primary">
                         <option value="none">No Grounding</option>
                         <option value="search">Web Search</option>
                         <option value="maps">Local Search</option>

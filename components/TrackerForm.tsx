@@ -81,8 +81,8 @@ const TrackerForm: React.FC<TrackerFormProps> = ({ log, onSave, date }) => {
                 <label className="block font-semibold text-text-secondary mb-2">Meals</label>
                 {meals.map((meal, index) => (
                     <div key={index} className="flex gap-2 mb-2 items-center">
-                        <input type="time" value={meal.time} onChange={(e) => handleMealChange(index, 'time', e.target.value)} className="p-2 border rounded-md w-1/4"/>
-                        <input type="text" placeholder="What did you eat?" value={meal.content} onChange={(e) => handleMealChange(index, 'content', e.target.value)} className="p-2 border rounded-md flex-grow"/>
+                        <input type="time" value={meal.time} onChange={(e) => handleMealChange(index, 'time', e.target.value)} className="p-2 bg-white border border-base-300 rounded-md w-1/4 focus:outline-none focus:ring-2 focus:ring-primary"/>
+                        <input type="text" placeholder="What did you eat?" value={meal.content} onChange={(e) => handleMealChange(index, 'content', e.target.value)} className="p-2 bg-white border border-base-300 rounded-md flex-grow focus:outline-none focus:ring-2 focus:ring-primary"/>
                         <button type="button" onClick={() => removeMeal(index)} className="text-red-500 hover:text-red-700 p-2">&times;</button>
                     </div>
                 ))}
@@ -92,7 +92,7 @@ const TrackerForm: React.FC<TrackerFormProps> = ({ log, onSave, date }) => {
             {/* Blood Glucose */}
             <div>
                 <label htmlFor="glucose" className="block font-semibold text-text-secondary mb-1">Blood Glucose (mg/dL)</label>
-                <input id="glucose" type="number" placeholder="e.g., 110" value={bloodGlucose || ''} onChange={(e) => setBloodGlucose(e.target.value ? parseInt(e.target.value) : undefined)} className="w-full p-2 border rounded-md"/>
+                <input id="glucose" type="number" placeholder="e.g., 110" value={bloodGlucose || ''} onChange={(e) => setBloodGlucose(e.target.value ? parseInt(e.target.value) : undefined)} className="w-full p-2 bg-white border border-base-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary"/>
             </div>
 
             {/* Symptoms */}
@@ -100,7 +100,7 @@ const TrackerForm: React.FC<TrackerFormProps> = ({ log, onSave, date }) => {
                 <label className="block font-semibold text-text-secondary mb-2">Symptoms</label>
                 <div className="flex flex-wrap gap-2">
                     {Object.keys(symptoms).map((symptom) => (
-                        <button type="button" key={symptom} onClick={() => handleSymptomChange(symptom as keyof SymptomLog)} className={`px-3 py-1 rounded-full text-sm transition-colors ${symptoms[symptom as keyof SymptomLog] ? 'bg-secondary text-white' : 'bg-base-200'}`}>
+                        <button type="button" key={symptom} onClick={() => handleSymptomChange(symptom as keyof SymptomLog)} className={`px-3 py-1 rounded-full text-sm transition-colors ${symptoms[symptom as keyof SymptomLog] ? 'bg-secondary text-white' : 'bg-base-300'}`}>
                             {symptom.charAt(0).toUpperCase() + symptom.slice(1)}
                         </button>
                     ))}
@@ -124,7 +124,7 @@ const TrackerForm: React.FC<TrackerFormProps> = ({ log, onSave, date }) => {
                 <label className="block font-semibold text-text-secondary mb-2">Sleep Quality</label>
                 <div className="flex gap-2">
                     {(['poor', 'fair', 'good', 'excellent'] as const).map(q => (
-                         <button type="button" key={q} onClick={() => setSleepQuality(q)} className={`px-3 py-1 rounded-full text-sm transition-colors ${sleepQuality === q ? 'bg-secondary text-white' : 'bg-base-200'}`}>
+                         <button type="button" key={q} onClick={() => setSleepQuality(q)} className={`px-3 py-1 rounded-full text-sm transition-colors ${sleepQuality === q ? 'bg-secondary text-white' : 'bg-base-300'}`}>
                             {q.charAt(0).toUpperCase() + q.slice(1)}
                         </button>
                     ))}
@@ -134,7 +134,7 @@ const TrackerForm: React.FC<TrackerFormProps> = ({ log, onSave, date }) => {
              {/* Notes */}
              <div>
                 <label htmlFor="notes" className="block font-semibold text-text-secondary mb-1">Notes</label>
-                <textarea id="notes" value={notes} onChange={(e) => setNotes(e.target.value)} className="w-full p-2 border rounded-md" rows={3}></textarea>
+                <textarea id="notes" value={notes} onChange={(e) => setNotes(e.target.value)} className="w-full p-2 bg-white border border-base-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary" rows={3}></textarea>
             </div>
 
             <button type="submit" className="w-full bg-primary hover:bg-primary-focus text-white font-bold py-3 px-4 rounded-lg transition-colors duration-300">Save Log</button>
