@@ -24,21 +24,21 @@ export const recipes: Recipe[] = [
   },
   {
     recipe_id: 'bk002',
-    name: 'Oatmeal with Almonds and Banana',
+    name: 'Greek Yogurt with Berries & Seeds',
     meal_type: 'Breakfast',
-    prep_time: '15 mins',
-    ingredients: ['1/2 cup rolled oats', '1 cup water or unsweetened almond milk', '1/2 banana, sliced', '1 tbsp slivered almonds', 'Pinch of cinnamon'],
+    prep_time: '5 mins',
+    ingredients: ['1 cup plain Greek yogurt (2%)', '1/2 cup mixed berries (fresh or frozen)', '1 tbsp chia seeds', '1 tbsp slivered almonds'],
     instructions: [
-      'Bring water or milk to a boil in a small saucepan.',
-      'Stir in oats and reduce heat to a simmer. Cook for 5-7 minutes, stirring occasionally.',
-      'Pour oatmeal into a bowl and top with banana slices, almonds, and a sprinkle of cinnamon.'
+        'In a bowl, combine the Greek yogurt and mixed berries.',
+        'Sprinkle chia seeds and slivered almonds on top.',
+        'Stir gently and serve immediately.'
     ],
     gi_rating: 'low',
     hernia_safe: true,
-    trigger_ingredients: [],
-    nutrition: { calories: 300, carbs: 50, protein: 10, fiber: 8, sugar: 10, glycemic_load: 18 },
-    eating_tips: 'Ensure oatmeal is not too hot. The fiber helps with satiety and blood sugar control.',
-    tags: ['fiber-rich', 'heart-healthy']
+    trigger_ingredients: ["berries (if sensitive)"],
+    nutrition: { calories: 340, carbs: 22, protein: 25, fiber: 9, sugar: 12, glycemic_load: 7 },
+    eating_tips: 'The high protein and fiber content provides long-lasting satiety and stable blood sugar. A fantastic replacement for high-carb cereals.',
+    tags: ['high-protein', 'fiber-rich', 'no-cook', 'quick']
   },
   // Lunches
   {
@@ -46,17 +46,17 @@ export const recipes: Recipe[] = [
     name: 'Grilled Chicken Salad',
     meal_type: 'Lunch',
     prep_time: '20 mins',
-    ingredients: ['4 oz grilled chicken breast, sliced', '3 cups mixed greens', '1/4 avocado, sliced', '1/2 cucumber, sliced', '1 tbsp olive oil', '1 tsp lemon juice (optional)'],
+    ingredients: ['4 oz grilled chicken breast, sliced', '3 cups mixed greens', '1/4 avocado, sliced', '1/2 cucumber, sliced', '1 tbsp olive oil'],
     instructions: [
       'Arrange mixed greens, cucumber, and avocado in a large bowl.',
       'Top with sliced grilled chicken.',
-      'Drizzle with olive oil and a small amount of lemon juice if tolerated. Toss gently.'
+      'Drizzle with olive oil and toss gently.'
     ],
     gi_rating: 'low',
     hernia_safe: true,
-    trigger_ingredients: ['lemon juice'],
+    trigger_ingredients: [],
     nutrition: { calories: 350, carbs: 10, protein: 30, fiber: 7, sugar: 2, glycemic_load: 2 },
-    eating_tips: 'Be mindful of acidic dressings. A simple olive oil drizzle is often best.',
+    eating_tips: 'A simple olive oil drizzle is often the safest and best dressing for hernia concerns. Avoid acidic vinaigrettes.',
     tags: ['lean-protein', 'healthy-fats', 'low-carb']
   },
   {
@@ -99,22 +99,23 @@ export const recipes: Recipe[] = [
   },
   {
     recipe_id: 'di002',
-    name: 'Turkey Meatballs with Zucchini Noodles',
+    name: 'Turkey Meatballs with Mushroom Gravy',
     meal_type: 'Dinner',
     prep_time: '35 mins',
-    ingredients: ['1 lb ground turkey', '1/4 cup breadcrumbs', '1 egg, beaten', '1 tsp Italian seasoning', '2 medium zucchinis, spiralized', '1 cup low-acid tomato sauce', '1 tbsp olive oil'],
+    ingredients: ['1 lb ground turkey', '1/4 cup oat flour', '1 egg, beaten', '1 tsp dried sage', '1.5 cups sliced cremini mushrooms', '1.5 tbsp olive oil', '1.5 cups low-sodium beef broth', '1.5 tbsp cornstarch', 'Serve with 2 cups zucchini noodles per person'],
     instructions: [
-      'In a bowl, combine ground turkey, breadcrumbs, egg, and seasoning. Form into meatballs.',
-      'Heat olive oil in a skillet and brown meatballs on all sides.',
-      'Add low-acid tomato sauce, cover, and simmer for 15-20 minutes until meatballs are cooked through.',
-      'Serve meatballs and sauce over a bed of fresh zucchini noodles.'
+      'In a bowl, combine ground turkey, oat flour, egg, and sage. Form into 1-inch meatballs (makes about 16).',
+      'Heat olive oil in a large skillet and brown meatballs on all sides. Remove and set aside.',
+      'In the same skillet, sauté mushrooms until golden. In a small bowl, whisk cornstarch with 3 tbsp of cold broth to make a slurry.',
+      'Add remaining broth to the skillet, bring to a simmer, then whisk in the slurry. Simmer for 2-3 minutes until thickened.',
+      'Return meatballs to the skillet, coat with gravy, and simmer for 5 more minutes. Serve over fresh zucchini noodles.'
     ],
     gi_rating: 'low',
-    hernia_safe: false,
-    trigger_ingredients: ['tomato sauce'],
-    nutrition: { calories: 450, carbs: 20, protein: 45, fiber: 6, sugar: 12, glycemic_load: 8 },
-    eating_tips: 'Use a low-acid or "no-tomato" tomato sauce alternative if sensitive. Zucchini noodles are a great low-carb pasta substitute.',
-    tags: ['lean-protein', 'low-carb']
+    hernia_safe: true,
+    trigger_ingredients: [],
+    nutrition: { calories: 420, carbs: 15, protein: 40, fiber: 5, sugar: 7, glycemic_load: 6 },
+    eating_tips: 'A savory, comforting meal that avoids acidic tomato sauce. Oat flour is a low-GI binder for the meatballs.',
+    tags: ['lean-protein', 'low-carb', 'comfort-food']
   },
   // Snacks
   {
@@ -147,7 +148,7 @@ export const recipes: Recipe[] = [
     gi_rating: 'low',
     hernia_safe: true,
     trigger_ingredients: ['apple skin (if sensitive)'],
-    nutrition: { calories: 180, carbs: 20, protein: 4, fiber: 5, sugar: 15, glycemic_load: 6 },
+    nutrition: { calories: 180, carbs: 20, protein: 4, fiber: 5, sugar: 15, glycemic_load: 7 },
     eating_tips: 'The combination of fiber from the apple and protein/fat from the almond butter helps stabilize blood sugar.',
     tags: ['fiber-rich', 'healthy-fats', 'snack']
   },
@@ -191,17 +192,17 @@ export const recipes: Recipe[] = [
     name: "Savory Buckwheat Crêpe",
     meal_type: "Breakfast",
     prep_time: "20 min",
-    ingredients: ["1/3 cup buckwheat flour", "1 large egg", "1/2 cup unsweetened almond milk", "1 tsp olive oil", "1 cup chopped spinach", "1/2 cup sliced mushrooms", "Pinch of dried thyme"],
+    ingredients: ["1/4 cup buckwheat flour", "1 large egg", "1/3 cup unsweetened almond milk", "1 tsp olive oil", "1/2 cup chopped spinach", "1/4 cup sliced mushrooms", "Pinch of dried thyme"],
     instructions: ["Whisk together buckwheat flour, egg, and almond milk until a smooth batter forms.", "Heat olive oil in a non-stick skillet over medium heat. Sauté mushrooms until browned, then add spinach and thyme and cook until wilted. Remove from pan.", "Pour half the batter into the hot skillet, swirling to create a thin crêpe. Cook for 2-3 minutes per side.", "Fill with the spinach and mushroom mixture. Repeat for the second crêpe."],
     gi_rating: "low",
     hernia_safe: true,
     trigger_ingredients: [],
     nutrition: {
-      calories: 310,
-      carbs: 30,
-      protein: 15,
-      fiber: 8,
-      sugar: 4,
+      calories: 250,
+      carbs: 20,
+      protein: 12,
+      fiber: 6,
+      sugar: 3,
       glycemic_load: 9
     },
     eating_tips: "This savory breakfast is a great way to get vegetables in early. Ensure it's not served too hot to avoid discomfort.",
@@ -298,7 +299,7 @@ export const recipes: Recipe[] = [
     prep_time: "25 min",
     ingredients: ["1 cup cooked quinoa", "1/2 cup canned chickpeas, rinsed and dried", "1 cup broccoli florets", "1/2 cup cubed sweet potato", "1 tbsp olive oil", "2 tbsp tahini", "2-3 tbsp water"],
     instructions: ["Preheat oven to 400°F (200°C). Toss chickpeas, broccoli, and sweet potato with olive oil and roast for 20 minutes until tender.", "While vegetables roast, whisk tahini and water together to make a smooth dressing.", "Assemble the bowl with quinoa, roasted vegetables, and chickpeas. Drizzle with tahini dressing."],
-    gi_rating: "low",
+    gi_rating: "medium",
     hernia_safe: true,
     trigger_ingredients: [],
     nutrition: {
@@ -307,9 +308,9 @@ export const recipes: Recipe[] = [
       protein: 16,
       fiber: 11,
       sugar: 7,
-      glycemic_load: 9
+      glycemic_load: 19
     },
-    eating_tips: "The combination of quinoa, chickpeas, and healthy fats from tahini provides sustained energy without a blood sugar spike.",
+    eating_tips: "This bowl has a moderate glycemic load due to quinoa and sweet potato. For better blood sugar control, consider reducing the portion of these ingredients to 1/2 cup each.",
     tags: ["plant-based", "high-fiber", "balanced-bowl"]
   },
   {
@@ -524,12 +525,12 @@ export const recipes: Recipe[] = [
   },
   {
     recipe_id: "D07",
-    name: "Mild Coconut Lentil & Chickpea Curry",
+    name: "Mild Coconut Lentil Curry",
     meal_type: "Dinner",
     prep_time: "30 min",
-    ingredients: ["1/2 cup red lentils", "1/2 cup canned chickpeas, rinsed", "1/2 can (7oz) full-fat coconut milk", "1.5 cups vegetable broth", "1 tsp grated ginger", "1 tsp turmeric", "1/2 tsp cumin", "Serve with 1 cup cooked brown rice"],
-    instructions: ["In a pot, combine lentils, broth, ginger, turmeric, and cumin. Bring to a boil, then simmer for 15 minutes.", "Stir in the chickpeas and coconut milk.", "Continue to simmer for another 10 minutes until lentils are soft and the curry has thickened.", "Serve over a bed of warm brown rice."],
-    gi_rating: "low",
+    ingredients: ["1/2 cup red lentils", "1/2 cup canned chickpeas, rinsed", "1/2 can (7oz) full-fat coconut milk", "1.5 cups vegetable broth", "1 tsp grated ginger", "1 tsp turmeric", "1/2 tsp cumin"],
+    instructions: ["In a pot, combine lentils, broth, ginger, turmeric, and cumin. Bring to a boil, then simmer for 15 minutes.", "Stir in the chickpeas and coconut milk.", "Continue to simmer for another 10 minutes until lentils are soft and the curry has thickened.", "Serve over steamed cauliflower rice or a very small portion (1/3 cup) of quinoa."],
+    gi_rating: "medium",
     hernia_safe: true,
     trigger_ingredients: ["ginger (if sensitive)"],
     nutrition: {
@@ -538,9 +539,9 @@ export const recipes: Recipe[] = [
       protein: 25,
       fiber: 15,
       sugar: 8,
-      glycemic_load: 10
+      glycemic_load: 15
     },
-    eating_tips: "This curry is intentionally mild. The healthy fats in coconut milk and high fiber content make it very satisfying.",
+    eating_tips: "This curry is very high in fiber which helps manage blood sugar, but the portion size is key. Serve with cauliflower rice to keep the glycemic load low.",
     tags: ["plant-based", "high-fiber", "vegan"]
   },
   {
@@ -550,7 +551,7 @@ export const recipes: Recipe[] = [
     prep_time: "45 min",
     ingredients: ["1 large yellow or orange bell pepper, halved", "4 oz ground turkey", "1/2 cup cooked brown rice", "1/2 cup finely chopped spinach", "1/4 cup chopped mushrooms", "1 tsp Italian seasoning"],
     instructions: ["Preheat oven to 375°F (190°C).", "In a skillet, cook ground turkey until browned. Drain any fat. Stir in cooked brown rice, spinach, mushrooms, and seasoning.", "Spoon the mixture into the bell pepper halves.", "Place in a baking dish with a little water in the bottom, cover with foil, and bake for 25 minutes. Uncover and bake for 10 more minutes."],
-    gi_rating: "low",
+    gi_rating: "medium",
     hernia_safe: true,
     trigger_ingredients: [],
     nutrition: {
@@ -559,9 +560,9 @@ export const recipes: Recipe[] = [
       protein: 30,
       fiber: 9,
       sugar: 7,
-      glycemic_load: 8
+      glycemic_load: 16
     },
-    eating_tips: "Yellow and orange peppers are less acidic than red ones. This is a great all-in-one meal.",
+    eating_tips: "The brown rice contributes most to the glycemic load. For a lower impact, use less rice and more non-starchy vegetables like mushrooms in the filling.",
     tags: ["high-protein", "balanced", "leftovers-friendly"]
   },
   {
@@ -608,24 +609,24 @@ export const recipes: Recipe[] = [
   },
   {
     recipe_id: "D11",
-    name: "Shepherd's Pie with Sweet Potato Topping",
+    name: "Shepherd's Pie with Cauliflower Topping",
     meal_type: "Dinner",
-    prep_time: "50 min",
-    ingredients: ["5 oz ground turkey", "1/2 cup chopped carrots", "1/2 cup frozen peas", "1/2 cup low-sodium beef broth", "1 tsp dried thyme", "1 cup mashed sweet potato", "1 tbsp olive oil"],
-    instructions: ["Preheat oven to 400°F (200°C).", "Heat olive oil in a skillet. Cook ground turkey until browned. Add carrots and cook for 5 minutes. Stir in broth and thyme, then add peas. Simmer for 5 minutes.", "Transfer the turkey mixture to a small baking dish.", "Spread the mashed sweet potato evenly over the top.", "Bake for 20 minutes, until the topping is lightly browned and the filling is bubbly."],
+    prep_time: "45 min",
+    ingredients: ["5 oz ground turkey", "1/2 cup chopped carrots", "1/2 cup frozen peas", "1/2 cup low-sodium beef broth", "1 tsp dried thyme", "2 cups cauliflower florets", "1 tbsp olive oil"],
+    instructions: ["Preheat oven to 400°F (200°C). Steam cauliflower until very tender, then mash with a fork or blender until smooth.", "Heat olive oil in a skillet. Cook ground turkey until browned. Add carrots and cook for 5 minutes. Stir in broth and thyme, then add peas. Simmer for 5 minutes.", "Transfer the turkey mixture to a small baking dish.", "Spread the cauliflower mash evenly over the top.", "Bake for 20 minutes, until the topping is lightly browned and the filling is bubbly."],
     gi_rating: "low",
     hernia_safe: true,
     trigger_ingredients: [],
     nutrition: {
-      calories: 470,
-      carbs: 40,
-      protein: 30,
-      fiber: 12,
-      sugar: 15,
-      glycemic_load: 10
+      calories: 380,
+      carbs: 20,
+      protein: 32,
+      fiber: 8,
+      sugar: 10,
+      glycemic_load: 6
     },
-    eating_tips: "A classic comfort dish made healthier. The sweet potato topping provides extra fiber and nutrients.",
-    tags: ["comfort-food", "high-fiber", "leftovers-friendly"]
+    eating_tips: "This version of a classic comfort dish uses a low-glycemic cauliflower topping instead of potatoes, making it much safer for blood sugar management.",
+    tags: ["comfort-food", "low-carb", "high-protein"]
   },
   {
     recipe_id: "D12",
@@ -674,42 +675,42 @@ export const recipes: Recipe[] = [
     name: "Creamy Avocado 'Pasta' with Shrimp",
     meal_type: "Dinner",
     prep_time: "20 min",
-    ingredients: ["1/2 ripe avocado", "1/4 cup unsweetened almond milk", "1 tbsp fresh basil, chopped", "4 oz cooked shrimp", "1.5 cups cooked whole-wheat or chickpea pasta"],
+    ingredients: ["1/2 ripe avocado", "1/4 cup unsweetened almond milk", "1 tbsp fresh basil, chopped", "4 oz cooked shrimp", "1 cup cooked chickpea pasta"],
     instructions: ["In a blender, combine avocado, almond milk, and basil. Blend until a smooth, creamy sauce forms.", "Gently heat the cooked pasta and shrimp in a saucepan over low heat.", "Pour the avocado sauce over the pasta and shrimp, tossing gently to coat everything.", "Season with a pinch of salt and pepper. Serve immediately."],
     gi_rating: "low",
     hernia_safe: true,
     trigger_ingredients: [],
     nutrition: {
-      calories: 480,
-      carbs: 45,
-      protein: 28,
-      fiber: 12,
-      sugar: 5,
-      glycemic_load: 10
+      calories: 430,
+      carbs: 35,
+      protein: 30,
+      fiber: 11,
+      sugar: 6,
+      glycemic_load: 9
     },
-    eating_tips: "This creamy sauce is made without dairy, relying on healthy fats from avocado. It's a quick and surprisingly decadent meal.",
+    eating_tips: "This creamy sauce is made without dairy, relying on healthy fats from avocado. Chickpea pasta offers more fiber and protein than traditional pasta.",
     tags: ["dairy-free", "healthy-fats", "quick"]
   },
   {
     recipe_id: "D15",
-    name: "Black Bean Burgers on Whole Grain Buns",
+    name: "Lemon Herb Baked Tilapia with Roasted Broccoli",
     meal_type: "Dinner",
-    prep_time: "30 min",
-    ingredients: ["1 can (15oz) black beans, rinsed and mashed", "1/2 cup oat flour", "1 tsp cumin", "1/2 tsp smoked paprika", "2 whole-grain, low-GI buns", "1/4 avocado, sliced", "Lettuce leaves"],
-    instructions: ["In a bowl, combine the mashed black beans, oat flour, cumin, and paprika. Form into two patties.", "Heat a non-stick skillet over medium heat. Cook patties for 5-7 minutes per side, until browned and firm.", "Serve the burgers on whole-grain buns, topped with sliced avocado and lettuce."],
+    prep_time: "25 min",
+    ingredients: ["1 (5oz) tilapia fillet", "2 cups broccoli florets", "1 tbsp olive oil", "1 tsp dried oregano", "1/2 tsp lemon zest", "Pinch of salt and pepper"],
+    instructions: ["Preheat oven to 400°F (200°C).", "Toss broccoli florets with half the olive oil, salt, and pepper on a baking sheet. Roast for 10 minutes.", "While broccoli roasts, rub the tilapia fillet with the remaining olive oil, oregano, and lemon zest.", "Add the tilapia to the baking sheet and roast for another 10-12 minutes, until the fish is flaky and broccoli is tender-crisp."],
     gi_rating: "low",
     hernia_safe: true,
     trigger_ingredients: [],
     nutrition: {
-      calories: 460,
-      carbs: 50,
-      protein: 25,
-      fiber: 16,
-      sugar: 6,
-      glycemic_load: 9
+      calories: 380,
+      carbs: 12,
+      protein: 35,
+      fiber: 7,
+      sugar: 4,
+      glycemic_load: 2
     },
-    eating_tips: "A hearty plant-based burger that's packed with fiber. The avocado adds healthy fats to keep you full.",
-    tags: ["plant-based", "vegan", "high-fiber"]
+    eating_tips: "Using lemon zest provides flavor without the acidity of lemon juice. This is a very light, easy-to-digest, and high-protein meal.",
+    tags: ["one-pan", "lean-protein", "low-carb"]
   },
   {
     recipe_id: "S04",
